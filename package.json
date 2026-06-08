@@ -2,6 +2,14 @@
   "name": "clara-mcp",
   "version": "1.0.0",
   "description": "Clara Wallet MCP Server - 8-tool wallet primitive for AI agents",
+  "homepage": "https://github.com/bflynn4141/clara-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bflynn4141/clara-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bflynn4141/clara-mcp/issues"
+  },
   "main": "dist/index.js",
   "type": "module",
   "bin": {
